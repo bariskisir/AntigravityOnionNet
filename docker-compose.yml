@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: antigravity-onionnet-api
+    ports:
+      - "8080:8080"
+    volumes:
+      - sqlite-data:/app/data
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - DatabaseSettings__ConnectionString=Data Source=/app/data/antigravity.db
+      - JwtSettings__Secret=DockerSuperSecretKeyThatMustBeAtLeast32CharactersLong!
+      - JwtSettings__Issuer=AntigravityOnionNet
+      - JwtSettings__Audience=AntigravityOnionNetClients
+      - JwtSettings__AccessTokenExpirationMinutes=15
+      - JwtSettings__RefreshTokenExpirationDays=30
+    restart: unless-stopped
+
+volumes:
+  sqlite-data:
+    driver: local

@@ -1,0 +1,56 @@
+syntax = "proto3";
+
+option csharp_namespace = "AntigravityOnionNet.API.Protos";
+
+package notes;
+
+service NotesGrpc {
+  rpc GetAll (GetAllNotesRequest) returns (NotesListResponse);
+  rpc GetById (GetNoteByIdRequest) returns (NoteItemResponse);
+  rpc Create (CreateNoteGrpcRequest) returns (NoteItemResponse);
+  rpc Update (UpdateNoteGrpcRequest) returns (NoteItemResponse);
+  rpc Delete (DeleteNoteRequest) returns (DeleteNoteResponse);
+}
+
+message GetAllNotesRequest {
+  string user_id = 1;
+}
+
+message GetNoteByIdRequest {
+  string note_id = 1;
+  string user_id = 2;
+}
+
+message CreateNoteGrpcRequest {
+  string user_id = 1;
+  string title = 2;
+  string content = 3;
+}
+
+message UpdateNoteGrpcRequest {
+  string note_id = 1;
+  string user_id = 2;
+  string title = 3;
+  string content = 4;
+}
+
+message DeleteNoteRequest {
+  string note_id = 1;
+  string user_id = 2;
+}
+
+message DeleteNoteResponse {
+  bool success = 1;
+}
+
+message NoteItemResponse {
+  string id = 1;
+  string title = 2;
+  string content = 3;
+  string created_at = 4;
+  string updated_at = 5;
+}
+
+message NotesListResponse {
+  repeated NoteItemResponse notes = 1;
+}
