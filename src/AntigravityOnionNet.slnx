@@ -1,7 +1,0 @@
-<Solution>
-  <Project Path="AntigravityOnionNet.Domain/AntigravityOnionNet.Domain.csproj" />
-  <Project Path="AntigravityOnionNet.Application/AntigravityOnionNet.Application.csproj" />
-  <Project Path="AntigravityOnionNet.Infrastructure/AntigravityOnionNet.Infrastructure.csproj" />
-  <Project Path="AntigravityOnionNet.API/AntigravityOnionNet.API.csproj" />
-  <Project Path="AntigravityOnionNet.Tests/AntigravityOnionNet.Tests.csproj" />
-</Solution>

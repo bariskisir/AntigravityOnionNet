@@ -1,4 +1,4 @@
-# AntigravityOnionNet
+# OnionNet
 
 .NET 10 Web API built with **Onion Architecture** — featuring JWT auth, gRPC, WebSocket, and SQLite.
 
@@ -6,11 +6,11 @@
 
 ```
 src/
-├── AntigravityOnionNet.Domain            # Entities, Interfaces
-├── AntigravityOnionNet.Application       # DTOs, Services, Settings
-├── AntigravityOnionNet.Infrastructure    # EF Core, Repositories, UoW, Logger
-├── AntigravityOnionNet.API               # Controllers, gRPC, WebSocket, DI
-└── AntigravityOnionNet.Tests             # xUnit + Moq
+├── OnionNet.Domain            # Entities, Interfaces
+├── OnionNet.Application       # DTOs, Services, Settings
+├── OnionNet.Infrastructure    # EF Core, Repositories, UoW, Logger
+├── OnionNet.API               # Controllers, gRPC, WebSocket, DI
+└── OnionNet.Tests             # xUnit + Moq
 ```
 
 ## Features
@@ -25,7 +25,7 @@ src/
 
 ```bash
 cd src
-dotnet run --project AntigravityOnionNet.API
+dotnet run --project OnionNet.API
 # Swagger UI → http://localhost:5000/swagger
 ```
 
@@ -58,7 +58,7 @@ dotnet test
 
 **WebSocket:** `ws://localhost:5000/ws/notifications` — JSON actions: `auth.login`, `auth.register`, `auth.refresh`, `notes.getall`, `notes.getbyid`, `notes.create`, `notes.update`, `notes.delete`
 
-**gRPC:** Proto files in `src/AntigravityOnionNet.API/Protos/`
+**gRPC:** Proto files in `src/OnionNet.API/Protos/`
 
 ## Tech Stack
 

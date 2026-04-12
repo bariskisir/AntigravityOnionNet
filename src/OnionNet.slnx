@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="OnionNet.Domain/OnionNet.Domain.csproj" />
+  <Project Path="OnionNet.Application/OnionNet.Application.csproj" />
+  <Project Path="OnionNet.Infrastructure/OnionNet.Infrastructure.csproj" />
+  <Project Path="OnionNet.API/OnionNet.API.csproj" />
+  <Project Path="OnionNet.Tests/OnionNet.Tests.csproj" />
+</Solution>

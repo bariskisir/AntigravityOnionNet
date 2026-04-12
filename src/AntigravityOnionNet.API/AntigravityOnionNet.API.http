@@ -1,6 +1,0 @@
-@AntigravityOnionNet.API_HostAddress = http://localhost:5070
-
-GET {{AntigravityOnionNet.API_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
